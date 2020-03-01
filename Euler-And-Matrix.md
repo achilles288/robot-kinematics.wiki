@@ -50,7 +50,7 @@ Substituting ![sin(theta) = 1](https://latex.codecogs.com/svg.latex?%5Cfn_cm%20%
 
 ![Trigonometric identity](https://latex.codecogs.com/svg.latex?%5Cfn_cm%20%5Clarge%20R_%7B02%7D%20%3D%20cos%5Cpsi%20cos%5Cphi%20&plus;%20sin%5Cpsi%20sin%5Cphi%20%3D%20cos%28%5Cpsi%20&plus;%20%5Cphi%29)
 
-In **Gimbal Lock**, both yaw and roll are rotating at the same axis and each of them can be any value. ![psi](https://latex.codecogs.com/svg.latex?%5Cfn_cm%20%5Clarge%20%5Cpsi) is taken zero.
+In **Gimbal Lock**, both yaw and roll are rotating at the same axis and one of them can be any value. Here, ![psi](https://latex.codecogs.com/svg.latex?%5Cfn_cm%20%5Clarge%20%5Cpsi) is taken zero.
 
 ![Finding phi](https://latex.codecogs.com/svg.latex?%5Cfn_cm%20%5Clarge%20%5Cphi%20%3D%20atan2%28R_%7B01%7D%2C%20R_%7B02%7D%29)
 
