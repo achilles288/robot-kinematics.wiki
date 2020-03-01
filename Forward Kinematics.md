@@ -29,3 +29,5 @@ Rotates the next joint's rotor axis about the **x-axis**.
 Putting all these together,
 
 ![Transform matrix from all 4 DH parameters](https://latex.codecogs.com/svg.latex?%5Cfn_cm%20%5Clarge%20T%20%3D%20T_%7Bd%7DR_%7B%5Ctheta%7DT_%7Ba%7DR_%7B%5Calpha%7D%20%3D%20%5Cbegin%7Bbmatrix%7D%20cos%5Ctheta%20%26-sin%5Ctheta%20cos%5Calpha%20%26sin%5Ctheta%20sin%5Calpha%20%26a.cos%5Ctheta%20%5C%5C%20sin%5Ctheta%20%26cos%5Ctheta%20cos%5Calpha%20%26-cos%5Ctheta%20sin%5Calpha%20%26a.sin%5Ctheta%20%5C%5C%200%26%20sin%5Calpha%26%20cos%5Calpha%20%26d%5C%5C%200%26%200%26%200%26%201%20%5Cend%7Bbmatrix%7D)
+
+[#Next page: Euler And Matrix](Euler-And-Matrix)

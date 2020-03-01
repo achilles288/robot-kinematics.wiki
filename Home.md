@@ -4,3 +4,4 @@ This wiki is the main source of documentation for developers working with (or co
 
 ![Robot arm simulation and mechanism](./images/robot-arm.png)
 
+[#Next page: Robot Kinematics Overview](Overview)

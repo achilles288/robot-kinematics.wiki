@@ -63,3 +63,5 @@ Similar approach to previous case with ![sin(theta) = -1](https://latex.codecogs
 ![Trigonometric identity](https://latex.codecogs.com/svg.latex?%5Cfn_cm%20%5Clarge%20R_%7B02%7D%20%3D%20-cos%5Cpsi%20cos%5Cphi%20&plus;%20sin%5Cpsi%20sin%5Cphi%20%3D%20-cos%28%5Cphi%20-%20%5Cpsi%29)
 
 ![Finding phi](https://latex.codecogs.com/svg.latex?%5Cfn_cm%20%5Clarge%20%5Cphi%20%3D%20atan2%28R_%7B01%7D%2C%20-R_%7B02%7D%29)
+
+[#Next page: C API Documentation](C-API-Documentation)
