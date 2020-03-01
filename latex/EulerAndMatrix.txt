@@ -1,0 +1,12 @@
+R = R_{z}(\phi)R_{y}(\theta)R_{x}(\psi)
+
+R = \begin{bmatrix}
+cos\theta cos\phi &sin\psi sin\theta cos\phi - cos\psi sin\phi  &cos\psi sin\theta cos\phi + sin\psi sin\phi\\ 
+cos\theta sin\phi &sin\psi sin\theta sin\phi + cos\psi cos\phi &cospsi sin\theta sin\phi - sin\psi cos\phi \\ 
+-sin\theta &sin\phi cos\theta  &cos\psi cos\theta 
+\end{bmatrix}
+
+
+https://latex.codecogs.com/svg.latex?%5Cfn_cm%20R%20%3D%20R_%7Bz%7D%28%5Cphi%29R_%7By%7D%28%5Ctheta%29R_%7Bx%7D%28%5Cpsi%29
+
+https://latex.codecogs.com/svg.latex?%5Cfn_cm%20R%20%3D%5Cbegin%7Bbmatrix%7D%20cos%5Ctheta%20cos%5Cphi%20%26sin%5Cpsi%20sin%5Ctheta%20cos%5Cphi%20-%20cos%5Cpsi%20sin%5Cphi%20%26cos%5Cpsi%20sin%5Ctheta%20cos%5Cphi%20&plus;%20sin%5Cpsi%20sin%5Cphi%5C%5C%20cos%5Ctheta%20sin%5Cphi%20%26sin%5Cpsi%20sin%5Ctheta%20sin%5Cphi%20&plus;%20cos%5Cpsi%20cos%5Cphi%20%26cospsi%20sin%5Ctheta%20sin%5Cphi%20-%20sin%5Cpsi%20cos%5Cphi%20%5C%5C%20-sin%5Ctheta%20%26sin%5Cphi%20cos%5Ctheta%20%26cos%5Cpsi%20cos%5Ctheta%20%5Cend%7Bbmatrix%7D

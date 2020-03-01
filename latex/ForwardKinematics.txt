@@ -1,0 +1,55 @@
+T = \begin{bmatrix}
+  &  &  & \\ 
+  &R &  &T \\ 
+  &  &  & \\ 
+0 &0 &0 &1 
+\end{bmatrix}
+
+T_{d} = \begin{bmatrix}
+1 &0 &0 &0 \\ 
+0 &1 &0 &0 \\ 
+0 &0 &1 &d \\ 
+0 &0 &0 &1
+\end{bmatrix}
+
+R_{\theta } = \begin{bmatrix}
+cos\theta &-sin\theta &0 &0 \\ 
+sin\theta &cos\theta &0 &0 \\ 
+0 &0 &1 &0 \\ 
+0 &0 &0 &1
+\end{bmatrix}
+
+T_{a} = \begin{bmatrix}
+1 &0 &0 &a \\ 
+0 &1 &0 &0 \\ 
+0 &0 &1 &0 \\ 
+0 &0 &0 &1
+\end{bmatrix}
+
+R_{\alpha} = \begin{bmatrix}
+1 &0 &0 &0 \\ 
+0 &cos\alpha &-sin\alpha &0 \\ 
+0 &sin\alpha &cos\alpha &0 \\ 
+0 &0 &0 &1
+\end{bmatrix}
+
+T = T_{d}R_{\theta}T_{a}R_{\alpha} = \begin{bmatrix}
+cos\theta &-sin\theta cos\alpha  &sin\theta sin\alpha  &a.cos\theta \\ 
+sin\theta &cos\theta cos\alpha  &-cos\theta sin\alpha  &a.sin\theta \\ 
+0& sin\alpha& cos\alpha &d\\ 
+0& 0& 0& 1
+\end{bmatrix}
+
+
+https://latex.codecogs.com/svg.latex?%5Cfn_cm%20%5Clarge%20T_%7Bd%7D%20%3D%20%5Cbegin%7Bbmatrix%7D%201%20%260%20%260%20%260%20%5C%5C%200%20%261%20%260%20%260%20%5C%5C%200%20%260%20%261%20%26d%20%5C%5C%200%20%260%20%260%20%261%20%5Cend%7Bbmatrix%7D
+
+https://latex.codecogs.com/svg.latex?%5Cfn_cm%20%5Clarge%20R_%7B%5Ctheta%20%7D%20%3D%20%5Cbegin%7Bbmatrix%7D%20cos%5Ctheta%20%26-sin%5Ctheta%20%260%20%260%20%5C%5C%20sin%5Ctheta%20%26cos%5Ctheta%20%260%20%260%20%5C%5C%200%20%260%20%261%20%260%20%5C%5C%200%20%260%20%260%20%261%20%5Cend%7Bbmatrix%7D
+
+https://latex.codecogs.com/svg.latex?%5Cfn_cm%20%5Clarge%20T_%7Ba%7D%20%3D%20%5Cbegin%7Bbmatrix%7D%201%20%260%20%260%20%26a%20%5C%5C%200%20%261%20%260%20%260%20%5C%5C%200%20%260%20%261%20%260%20%5C%5C%200%20%260%20%260%20%261%20%5Cend%7Bbmatrix%7D
+
+https://latex.codecogs.com/svg.latex?%5Cfn_cm%20%5Clarge%20R_%7B%5Calpha%7D%20%3D%20%5Cbegin%7Bbmatrix%7D%201%20%260%20%260%20%260%20%5C%5C%200%20%26cos%5Calpha%20%26-sin%5Calpha%20%260%20%5C%5C%200%20%26sin%5Calpha%20%26cos%5Calpha%20%260%20%5C%5C%200%20%260%20%260%20%261%20%5Cend%7Bbmatrix%7D
+
+https://latex.codecogs.com/svg.latex?%5Cfn_cm%20%5Clarge%20T%20%3D%20T_%7Bd%7DR_%7B%5Ctheta%7DT_%7Ba%7DR_%7B%5Calpha%7D%20%3D%20%5Cbegin%7Bbmatrix%7D%20cos%5Ctheta%20%26-sin%5Ctheta%20cos%5Calpha%20%26sin%5Ctheta%20sin%5Calpha%20%26a.cos%5Ctheta%20%5C%5C%20sin%5Ctheta%20%26cos%5Ctheta%20cos%5Calpha%20%26-cos%5Ctheta%20sin%5Calpha%20%26a.sin%5Ctheta%20%5C%5C%200%26%20sin%5Calpha%26%20cos%5Calpha%20%26d%5C%5C%200%26%200%26%200%26%201%20%5Cend%7Bbmatrix%7D
+
+https://latex.codecogs.com/svg.latex?%5Cfn_cm%20%5Clarge%20T%20%3D%20%5Cbegin%7Bbmatrix%7D%20%26%20%26%20%26%20%5C%5C%20%26R%20%26%20%26T%20%5C%5C%20%26%20%26%20%26%20%5C%5C%200%20%260%20%260%20%261%20%5Cend%7Bbmatrix%7D
+
