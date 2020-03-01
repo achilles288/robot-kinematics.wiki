@@ -38,7 +38,7 @@ With similar approach in previous step, at ![R00](https://latex.codecogs.com/svg
 
 ### What If Gimbal Lock?
 
-**Gimbal Lock** is the state where the **Euler** rotations loss one degree of freedom when the second order rotation takes a 90 degree rotation, the third rotation axis becomes identical to the previous first rotation axis.
+**Gimbal Lock** is the state where the **Euler** rotations loss one degree of freedom. When the second order rotation takes a 90 degree rotation, the third rotation axis becomes identical to the previous first rotation axis.
 
 Since ![cos(theta) = 0](https://latex.codecogs.com/svg.latex?%5Cfn_cm%20%5Clarge%20cos%5Ctheta%20%3D%200), the above equations don't work and another approach is to be observed.
 
