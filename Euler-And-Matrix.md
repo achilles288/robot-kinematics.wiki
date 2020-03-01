@@ -14,9 +14,9 @@ For the sequence of rotations, the order is taken as yaw, pitch and roll.
 
 Starting with ![R20](https://latex.codecogs.com/svg.latex?%5Cfn_cm%20%5Clarge%20R_%7B20%7D), it is found that
 
-![Finding theta](https://latex.codecogs.com/svg.latex?%5Cfn_cm%20%5Clarge%20R_%7B20%7D%20%3D%20sin%5Ctheta)
+![Finding theta](https://latex.codecogs.com/svg.latex?%5Cfn_cm%20%5Clarge%20R_%7B20%7D%20%3D%20-sin%5Ctheta)
 
-![Finding theta](https://latex.codecogs.com/svg.latex?%5Cfn_cm%20%5Clarge%20%5Ctheta%20%3D%20sin%5E%7B-1%7DR_%7B20%7D)
+![Finding theta](https://latex.codecogs.com/svg.latex?%5Cfn_cm%20%5Clarge%20%5Ctheta%20%3D%20sin%5E%7B-1%7D%28-R_%7B20%7D%29)
 
 ### Finding ![psi](https://latex.codecogs.com/svg.latex?%5Cfn_cm%20%5Clarge%20%5Cboldsymbol%7B%5Cpsi%7D)
 
