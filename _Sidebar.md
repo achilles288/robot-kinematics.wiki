@@ -2,7 +2,4 @@
 ### [Mathematical Analysis](Forward-Kinematics)
 - #### [Forward Kinematics](Forward-Kinematics)
 - #### [Euler And Matrix](Euler-And-Matrix)
-### [C API Documentation](C-API-Documentation)
-- #### [Kinematics](C-API-Documentation%3A-Kinematics)
-- #### [Vector](C-API-Documentation%3A-Vector)
-- #### [Matrix](C-API-Documentation%3A-Matrix)
+### [C API Documentation](https://staytu.github.io/robot-kinematics/api/)
