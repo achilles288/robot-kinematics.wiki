@@ -64,4 +64,4 @@ Similar approach to previous case with ![sin(theta) = -1](latex/sint-eq-m1.svg),
 
 ![Finding phi](latex/euler-glock-eq6.svg)
 
-[#Next page: C API Documentation](https://staytu.github.io/robot-kinematics/api/)
+[#Next page: C API Documentation](https://khantkyawkhaung.github.io/robot-kinematics/api/)

@@ -1,6 +1,6 @@
-In mechanical engineering, robotics and animations, kinematics is used to describe the motion of systems composed of joined parts such as an engine, a robotic arm or the human skeleton. **STA’s Robot Kinematics** is a light-weight **C** API specifically designed for robotics. They compute transformations of kinematic chain with rotary joints. The main applications are for robot arms, quadruped robots and humanoid robots.
+In mechanical engineering, robotics and animations, kinematics is used to describe the motion of systems composed of joined parts such as an engine, a robotic arm or the human skeleton. **Robot Kinematics** is a light-weight **C** API specifically designed for robotics. They compute transformations of kinematic chain with rotary joints. The main applications are for robot arms, quadruped robots and humanoid robots.
 
-![Robot arm simulation and mechanism](./images/robot-arm.png)
+![Robot arm simulation](./images/robot-arm.png)
 
 With the application of some linear algebra, forward kinematics is done by iterative multiplication of transform matrices each computed from **DH** (**Denavit Hartenberg**) parameters for each link transform. The library also handles the resultant matrix for extraction of translation vector and rotation in **Euler Angles** (roll, pitch and yaw). Using forward kinematics, the output of a mechanism obtained from joint variables can be computed and visualized (both translation and rotation).
 
